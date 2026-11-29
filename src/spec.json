@@ -1,0 +1,303 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Consulta gli appuntamenti della biblioteca, verifica la disponibilità e registra nuove attività con i posti ancora disponibili.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "eventi-in-programma",
+      "title": "Eventi in programma",
+      "description": "Calendario delle attività culturali con capienza e iscrizioni aggiornate.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "42"
+        },
+        {
+          "label": "Iscrizioni registrate",
+          "value": "96"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Sede",
+        "Iscritti",
+        "Posti rimasti"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "10:00",
+          "Racconti tra le nuvole",
+          "Lettura",
+          "Sala Lumo",
+          "12",
+          "8"
+        ],
+        [
+          "15/06/2026",
+          "17:30",
+          "Piccolo laboratorio di carta",
+          "Laboratorio",
+          "Sala Vela",
+          "9",
+          "3"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Storie in viaggio",
+          "Incontro",
+          "Sala Nubi",
+          "14",
+          "6"
+        ],
+        [
+          "17/06/2026",
+          "10:30",
+          "Colori e parole",
+          "Laboratorio",
+          "Sala Lumo",
+          "8",
+          "4"
+        ],
+        [
+          "18/06/2026",
+          "16:00",
+          "Pomeriggio di fiabe",
+          "Lettura",
+          "Sala Vela",
+          "15",
+          "5"
+        ],
+        [
+          "19/06/2026",
+          "18:30",
+          "Mappe immaginarie",
+          "Incontro",
+          "Sala Nubi",
+          "11",
+          "9"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Costruire un libro",
+          "Laboratorio",
+          "Sala Lumo",
+          "13",
+          "7"
+        ],
+        [
+          "21/06/2026",
+          "17:00",
+          "Voci di carta",
+          "Lettura",
+          "Sala Vela",
+          "14",
+          "0"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Sede",
+        "Iscritti",
+        "Posti rimasti"
+      ]
+    },
+    {
+      "id": "iscrizioni",
+      "title": "Iscrizioni",
+      "description": "Elenco delle prenotazioni associate agli eventi in programma.",
+      "metrics": [
+        {
+          "label": "Iscrizioni attive",
+          "value": "18"
+        },
+        {
+          "label": "In attesa",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Evento",
+        "Partecipante",
+        "Numero posti",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "Racconti tra le nuvole",
+          "Nara Lumo",
+          "1",
+          "Confermata"
+        ],
+        [
+          "14/06/2026",
+          "Racconti tra le nuvole",
+          "Timo Vela",
+          "2",
+          "Confermata"
+        ],
+        [
+          "15/06/2026",
+          "Piccolo laboratorio di carta",
+          "Sera Nubi",
+          "1",
+          "Confermata"
+        ],
+        [
+          "15/06/2026",
+          "Piccolo laboratorio di carta",
+          "Milo Lumo",
+          "1",
+          "In attesa"
+        ],
+        [
+          "16/06/2026",
+          "Storie in viaggio",
+          "Vela Orin",
+          "2",
+          "Confermata"
+        ],
+        [
+          "17/06/2026",
+          "Colori e parole",
+          "Nubi Lira",
+          "1",
+          "Confermata"
+        ],
+        [
+          "18/06/2026",
+          "Pomeriggio di fiabe",
+          "Lumo Neri",
+          "3",
+          "Confermata"
+        ],
+        [
+          "19/06/2026",
+          "Mappe immaginarie",
+          "Tavi Vela",
+          "1",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Evento",
+        "Partecipante",
+        "Numero posti",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-e-capienze",
+      "title": "Sale e capienze",
+      "description": "Spazi disponibili per gli appuntamenti e capienza residua per fascia oraria.",
+      "metrics": [
+        {
+          "label": "Sale utilizzate",
+          "value": "3"
+        },
+        {
+          "label": "Capienza complessiva residua",
+          "value": "42"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sede",
+        "Capienza",
+        "Evento",
+        "Posti rimasti"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "10:00",
+          "Sala Lumo",
+          "20",
+          "Racconti tra le nuvole",
+          "8"
+        ],
+        [
+          "15/06/2026",
+          "17:30",
+          "Sala Vela",
+          "12",
+          "Piccolo laboratorio di carta",
+          "3"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Sala Nubi",
+          "20",
+          "Storie in viaggio",
+          "6"
+        ],
+        [
+          "17/06/2026",
+          "10:30",
+          "Sala Lumo",
+          "16",
+          "Colori e parole",
+          "4"
+        ],
+        [
+          "18/06/2026",
+          "16:00",
+          "Sala Vela",
+          "20",
+          "Pomeriggio di fiabe",
+          "5"
+        ],
+        [
+          "19/06/2026",
+          "18:30",
+          "Sala Nubi",
+          "20",
+          "Mappe immaginarie",
+          "9"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Sala Lumo",
+          "20",
+          "Costruire un libro",
+          "7"
+        ],
+        [
+          "21/06/2026",
+          "17:00",
+          "Sala Vela",
+          "14",
+          "Voci di carta",
+          "0"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sede",
+        "Capienza",
+        "Evento",
+        "Posti rimasti"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
